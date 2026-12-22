@@ -1,6 +1,6 @@
 """Compute P(q^2) and q^-# for the small-prime table in the paper.
 
-The default range reproduces the rows for q = 5, 7, 11, and 13.
+The default range reproduces the entries for q = 5, 7, 11, and 13.
 """
 
 import math
